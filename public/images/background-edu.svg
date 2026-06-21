@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100% 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Main Background Gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DB8D0"></stop>
+      <stop offset="45%" stop-color="#1D8CB5"></stop>
+      <stop offset="100%" stop-color="#003E63"></stop>
+    </linearGradient>
+
+
+    <!-- Dark Blue Vignette -->
+    <radialGradient id="vignette" cx="100%" cy="100%" r="90%">
+      <stop offset="0%" stop-color="#002E4D" stop-opacity="0.6"></stop>
+      <stop offset="100%" stop-color="#002E4D" stop-opacity="0"></stop>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Gradient -->
+  <rect width="100%" height="100%" fill="url(#bg)"></rect>
+
+  <!-- Green Glow -->
+  <rect width="100%" height="100%" fill="url(#glow)"></rect>
+
+  <!-- Dark Corner Effect -->
+  <rect width="100%" height="100%" fill="url(#vignette)"></rect>
+</svg>
